@@ -1,0 +1,14 @@
+C:\Users\Jimmy\Downloads\ComunidadEducativa\bin\Debug\net9.0\ComunidadEducativa.exe
+C:\Users\Jimmy\Downloads\ComunidadEducativa\bin\Debug\net9.0\ComunidadEducativa.deps.json
+C:\Users\Jimmy\Downloads\ComunidadEducativa\bin\Debug\net9.0\ComunidadEducativa.runtimeconfig.json
+C:\Users\Jimmy\Downloads\ComunidadEducativa\bin\Debug\net9.0\ComunidadEducativa.dll
+C:\Users\Jimmy\Downloads\ComunidadEducativa\bin\Debug\net9.0\ComunidadEducativa.pdb
+C:\Users\Jimmy\Downloads\ComunidadEducativa\obj\Debug\net9.0\ComunidadEducativa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jimmy\Downloads\ComunidadEducativa\obj\Debug\net9.0\ComunidadEducativa.AssemblyInfoInputs.cache
+C:\Users\Jimmy\Downloads\ComunidadEducativa\obj\Debug\net9.0\ComunidadEducativa.AssemblyInfo.cs
+C:\Users\Jimmy\Downloads\ComunidadEducativa\obj\Debug\net9.0\ComunidadEducativa.csproj.CoreCompileInputs.cache
+C:\Users\Jimmy\Downloads\ComunidadEducativa\obj\Debug\net9.0\ComunidadEducativa.dll
+C:\Users\Jimmy\Downloads\ComunidadEducativa\obj\Debug\net9.0\refint\ComunidadEducativa.dll
+C:\Users\Jimmy\Downloads\ComunidadEducativa\obj\Debug\net9.0\ComunidadEducativa.pdb
+C:\Users\Jimmy\Downloads\ComunidadEducativa\obj\Debug\net9.0\ComunidadEducativa.genruntimeconfig.cache
+C:\Users\Jimmy\Downloads\ComunidadEducativa\obj\Debug\net9.0\ref\ComunidadEducativa.dll
